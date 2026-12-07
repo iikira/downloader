@@ -19,6 +19,8 @@ github.com/google/go-cmp v0.4.0/go.mod h1:v8dTdLbMG2kIc/vJvl+f65V22dbkXbowE6jgT/
 github.com/google/gofuzz v1.0.0/go.mod h1:dBl0BpW6vV/+mYPU4Po3pmUjxk6FQPldtuIdl/M65Eg=
 github.com/iikira/iikira-go-utils v0.0.0-20260531050243-3cc148db824d h1:9w2DrwKkV3GwRd+8MPLpwMhLKFmKy4k5z7fA9VFbtfw=
 github.com/iikira/iikira-go-utils v0.0.0-20260531050243-3cc148db824d/go.mod h1:KFxx4SCVKDQoXK5T+uwZ0lsglU3t+fcFNrbLxWhkVGw=
+github.com/iikira/iikira-go-utils v0.0.0-20261207111437-3c3922b85154 h1:jd9eCxX3l+R89sD++jS3kzaya7wwF2hcRB19uc2MvbQ=
+github.com/iikira/iikira-go-utils v0.0.0-20261207111437-3c3922b85154/go.mod h1:KFxx4SCVKDQoXK5T+uwZ0lsglU3t+fcFNrbLxWhkVGw=
 github.com/json-iterator/go v1.1.10 h1:Kz6Cvnvv2wGdaG/V8yMvfkmNiXq9Ya2KUv4rouJJr68=
 github.com/json-iterator/go v1.1.10/go.mod h1:KdQUCv79m/52Kvf8AW2vK1V8akMuk1QjK/uOdHXbAo4=
 github.com/kardianos/osext v0.0.0-20190222173326-2bc1f35cddc0 h1:iQTw/8FWTuc7uiaSepXwyf3o52HaUYcV+Tu66S3F5GA=
